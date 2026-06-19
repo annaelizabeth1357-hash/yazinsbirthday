@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Journey Begins | Yachivava ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.9)), url("https://images.unsplash.com/photo-1577223625816-7546f13df25d");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 45px;
+            color: #FFD700;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(255,215,0,0.5);
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #a0a0a0;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+
+        /* Photo Section */
+        .photo-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            display: inline-block;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .baby-photo {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 12px;
+            border: 3px solid #FFD700;
+        }
+
+        .photo-caption {
+            margin-top: 15px;
+            font-size: 16px;
+            color: #FFD700;
+            font-style: italic;
+        }
+
+        /* Letter/Writings Section */
+        .story-box {
+            background: rgba(0, 0, 0, 0.6);
+            border-left: 4px solid #FFD700;
+            padding: 30px;
+            border-radius: 0 20px 20px 0;
+            text-align: left;
+            box-shadow: 5px 5px 25px rgba(0,0,0,0.6);
+            margin-bottom: 40px;
+        }
+
+        .story-box p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #e0e0e0;
+            margin-bottom: 20px;
+        }
+
+        .story-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Navigation Buttons */
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            color: #FFD700;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #FFD700;
+            border-radius: 50px;
+            transition: 0.3s ease;
+            font-size: 16px;
+            background: rgba(0,0,0,0.2);
+        }
+
+        .btn:hover {
+            background: #FFD700;
+            color: black;
+            transform: translateY(-2px);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 720px) {
+            body { padding: 20px 10px; }
+            h1 { font-size: 34px; }
+            .subtitle { font-size: 16px; }
+            .photo-card { padding: 18px; }
+            .story-box { padding: 20px; }
+            .story-box p { font-size: 16px; }
+            .btn { width: 100%; text-align: center; }
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 28px; }
+            .story-box { padding: 16px; }
+            .story-box p { font-size: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1>The Baby Era 🍼</h1>
+        <p class="subtitle">Where the legend of Yachivava began...</p>
+
+        <!-- Baby Photo Box -->
+        <div class="photo-card">
+            <!-- Change "baby.jpg" to whatever your image file is named -->
+            <img src="baby.png" alt="Yachivava as a baby" class="baby-photo">
+            <div class="photo-caption">Look at that little future football champion! ⚽</div>
+        </div>
+
+        <!-- Writings / Letter Box -->
+        <div class="story-box">
+            <p>
+                From a tiny little baby to the incredible person you are today, 
+                watching you grow, chase your passions, and play the sport you love 
+                has been the most wonderful journey. 
+            </p>
+            
+            <p>
+                Every single chapter of your life is beautiful, and I am so incredibly 
+                grateful to be a part of it. ❤️
+            </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="nav-links">
+            
+            <!-- You can link this to a next page later if you want to add more! -->
+             <a href="love.html" class="btn">Next Chapter➡️</a>>Next Chapter ➡️</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

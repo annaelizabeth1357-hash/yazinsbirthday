@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love for Yachivava ❤️</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        min-height: 100vh;
+        margin: 0;
+        background: linear-gradient(180deg, #1a1a2f 0%, #08121a 100%);
+        color: #f7f7f7;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .love-card {
+        width: 100%;
+        max-width: 920px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 28px;
+        backdrop-filter: blur(18px);
+        box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+        overflow: hidden;
+        padding: 30px;
+    }
+
+    .main-photo-container {
+        position: relative;
+        margin-bottom: 25px;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    .main-photo {
+        width: 100%;
+        max-height: 470px;
+        object-fit: cover;
+        display: block;
+        border-radius: 20px;
+        border: 2px solid #FFD700;
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+        transition: transform 0.5s ease;
+    }
+
+    .main-photo-container:hover .main-photo {
+        transform: scale(1.03);
+    }
+
+    .heartbeat {
+        position: absolute;
+        bottom: 16px;
+        right: 18px;
+        font-size: 36px;
+        animation: beat 1s infinite alternate;
+    }
+
+    @keyframes beat {
+        to { transform: scale(1.2); }
+    }
+
+    .love-letter {
+        font-size: 20px;
+        line-height: 1.9;
+        color: #ececec;
+    }
+
+    .love-letter p {
+        margin-bottom: 22px;
+    }
+
+    .highlight {
+        color: #FFD700;
+        font-weight: 700;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 14px 32px;
+        color: black;
+        background: #FFD700;
+        text-decoration: none;
+        font-weight: 700;
+        border-radius: 999px;
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+        box-shadow: 0 8px 18px rgba(255, 215, 0, 0.35);
+    }
+
+    .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 24px rgba(255, 215, 0, 0.45);
+    }
+
+    @media (max-width: 720px) {
+        .love-card {
+            padding: 22px;
+        }
+
+        .love-letter {
+            font-size: 18px;
+        }
+
+        .main-photo {
+            max-height: 320px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .love-card {
+            padding: 18px;
+        }
+
+        .love-letter {
+            font-size: 16px;
+        }
+
+        .btn {
+            width: 100%;
+            text-align: center;
+            padding: 16px 20px;
+        }
+    }
+</style>
+</head>
+<body>
+    <div class="love-card">
+        <div class="main-photo-container">
+            <img src="us-love.jpg" alt="Us" class="main-photo">
+            <div class="heartbeat">💖</div>
+        </div>
+
+        <div class="love-letter">
+            <p><span class="highlight">We didn't just share moments; we shared pieces of our souls.</span></p>
+            <p>Sometimes I think about how perfectly we fit into each other's lives, and I genuinely feel like <span class="highlight">God should have made us meet even sooner.</span> But even though we can't change the past, I am so incredibly grateful that our paths finally crossed. You were worth every single second of the wait.</p>
+            <p>Thank you for being my safe place, my best friend, and my favorite person in the entire world. No matter where life takes us, I’m always going to be right here by your side. ❤️</p>
+        </div>
+
+        <a href="letter.html" class="btn">Final Chapter: My Heart ➡️</a>
+    </div>
+</body>
+</html>
